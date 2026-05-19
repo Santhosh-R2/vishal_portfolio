@@ -92,7 +92,7 @@ const App = () => {
           Accept: "application/json",
         },
         body: JSON.stringify({
-          access_key: "82c24588-997f-41f2-a425-9bf387808cb5", // Web3forms API Key
+          access_key: "a5eade39-5ed7-487b-a1bf-57db39f54892", // Web3forms API Key
           ...formData
         }),
       });
